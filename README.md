@@ -1,4 +1,4 @@
-# Mundo Senai 2026 4.0
+# Mundo Senai 2026 - TRIAGEM 4.0
 
 [![PHP](https://img.shields.io/badge/Backend-PHP-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![HTML5](https://img.shields.io/badge/Frontend-HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
